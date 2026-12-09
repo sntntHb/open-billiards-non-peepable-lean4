@@ -1,0 +1,23 @@
+{
+  "title": "Negative Resolution of Dettmann's Open Problem 19: One Cannot \"Peep\" the Shape of a Drum (arXiv:1007.4166)",
+  "description": "Standalone pure Lean 4 (v4.36.0, Init-only, zero external imports, zero custom axioms) negative resolution of Open Problem 19 (\"Can you 'peep' the shape of a drum?\") in Carl P. Dettmann, Recent advances in open billiards with some open problems (arXiv:1007.4166, ARXM-30158).",
+  "upload_type": "software",
+  "license": "MIT",
+  "creators": [
+    {
+      "name": "Takeyama, Keito"
+    }
+  ],
+  "keywords": [
+    "Lean 4",
+    "formal verification",
+    "mathematics"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "arXiv:1007.4166",
+      "relation": "references",
+      "scheme": "arxiv"
+    }
+  ]
+}
