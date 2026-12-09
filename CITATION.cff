@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use this software or formalization, please cite it as below."
+title: "Negative Resolution of Dettmann's Open Problem 19: One Cannot \"Peep\" the Shape of a Drum (arXiv:1007.4166)"
+authors:
+  - family-names: Takeyama
+    given-names: Keito
+repository-code: "https://github.com/sntntHb/open-billiards-non-peepable-lean4"
+license: MIT
+version: "1.0.0"
+date-released: "2026-12-09"
