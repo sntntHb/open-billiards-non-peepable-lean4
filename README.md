@@ -4,6 +4,7 @@
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
 [![unsolved-science PR #4792](https://img.shields.io/badge/unsolved--science-PR%20%234792-purple)](https://github.com/Okidoki9903/unsolved-science/pull/4792)
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24990767.svg)](https://doi.org/10.5281/zenodo.24990767)
+[![Verify Lean 4](https://github.com/sntntHb/open-billiards-non-peepable-lean4/actions/workflows/verify.yml/badge.svg)](https://github.com/sntntHb/open-billiards-non-peepable-lean4/actions/workflows/verify.yml)
 
 Standalone pure Lean 4 (`v4.36.0`, `Init`-only, zero external imports, zero custom axioms) negative resolution of **Open Problem 19** (*"Can you 'peep' the shape of a drum?"*) in Carl P. Dettmann, *Recent advances in open billiards with some open problems* (`arXiv:1007.4166`, `ARXM-30158`).
 
